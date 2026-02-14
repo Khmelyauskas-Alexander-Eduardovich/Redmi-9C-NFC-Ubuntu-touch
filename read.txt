@@ -1,0 +1,14 @@
+rm -v /home/phablet/.local/share/history-service/history*
+systemctl --user restart history-daemon
+systemctl --user stop history-daemon
+sudo usermod -c "Khmelyauskas Князь" phablet
+sudo chfn -f "Khmelyauskas" phablet --extrausers
+sudo chfn -f "Khmelyauskas Alexander Eduardovich Князь" phablet --extrausers
+sudo chfn -f "Khmelyauskas Alexander Eduardovich" phablet --extrausers
+sudo chfn -f "Khmelyauskas" phablet --extrausers
+sudo nano /etc/hostname
+sudo hostname Khmelyauskas-Alexander-Eduardovich
+sudo hostname Хмеляускас-Александр-Эдуардович
+sudo hostname JasonWalt-Bab@
+sudo hostname JasonWalt-Baba
+sudo hostname Khmelyauskas-Alexander-Eduardovich
